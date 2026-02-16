@@ -1,0 +1,141 @@
+.ag-theme-balham.agx-dark {
+  --agx-bg: #1e1e1e;           
+  --agx-panel: #252526;         
+  --agx-row-odd: #1f1f1f;
+  --agx-row-even: #252526;
+  --agx-hover: rgba(255, 255, 255, 0.04);
+  --agx-selected: rgba(0, 122, 204, 0.18);
+  --agx-border: rgba(255, 255, 255, 0.08);
+  --agx-border-strong: rgba(255, 255, 255, 0.12);
+  --agx-text: rgba(255, 255, 255, 0.86);
+  --agx-text-dim: rgba(255, 255, 255, 0.60);
+
+  background: var(--agx-bg) !important;
+}
+
+.ag-theme-balham.agx-dark .ag-root-wrapper,
+.ag-theme-balham.agx-dark .ag-root-wrapper-body {
+  background: var(--agx-bg) !important;
+  border: 0 !important;
+}
+
+.ag-theme-balham.agx-dark .ag-header {
+  background: var(--agx-panel) !important;
+  border-bottom: 1px solid var(--agx-border-strong) !important;
+}
+
+.ag-theme-balham.agx-dark .ag-header-cell,
+.ag-theme-balham.agx-dark .ag-header-group-cell {
+  background: var(--agx-panel) !important;
+}
+
+.ag-theme-balham.agx-dark .ag-header-cell-text {
+  color: var(--agx-text) !important;
+  font-weight: 600;
+}
+
+.ag-theme-balham.agx-dark .ag-header-cell {
+  border-right: 1px solid var(--agx-border) !important;
+}
+.ag-theme-balham.agx-dark .ag-header-cell:last-child {
+  border-right: 0 !important;
+}
+
+.ag-theme-balham.agx-dark .ag-row {
+  border-bottom: 1px solid var(--agx-border) !important;
+}
+
+.ag-theme-balham.agx-dark .ag-row-odd {
+  background: var(--agx-row-odd) !important;
+}
+
+.ag-theme-balham.agx-dark .ag-row-even {
+  background: var(--agx-row-even) !important;
+}
+
+/* Hover */
+.ag-theme-balham.agx-dark .ag-row-hover {
+  background: var(--agx-hover) !important;
+}
+
+/* Selected */
+.ag-theme-balham.agx-dark .ag-row.ag-row-selected {
+  background: var(--agx-selected) !important;
+}
+
+/* Cells */
+.ag-theme-balham.agx-dark .ag-cell {
+  background: transparent !important;
+  color: var(--agx-text) !important;
+  border: 0 !important;
+
+  /* vertical column separators like screenshot */
+  border-right: 1px solid var(--agx-border) !important;
+
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+/* remove last vertical line at the very end */
+.ag-theme-balham.agx-dark .ag-center-cols-container .ag-row .ag-cell:last-child {
+  border-right: 0 !important;
+}
+
+/* Dim text helper */
+.agx-dim {
+  color: var(--agx-text-dim) !important;
+}
+
+/* Your badge (keep) */
+.agx-an-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.10);
+  border: 1px solid var(--agx-border);
+  font-weight: 900;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+/* Action button (VSCode blue) */
+.agx-action-btn {
+  padding: 6px 16px !important;
+  font-size: 12px;
+  border-radius: 8px;
+  background: #007acc;
+  color: #ffffff;
+  border: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+.agx-action-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Keep shrink behavior */
+.assertions-grid-container {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.assertions-grid-container .ag-root-wrapper,
+.assertions-grid-container .ag-root-wrapper-body,
+.assertions-grid-container .ag-center-cols-clipper,
+.assertions-grid-container .ag-center-cols-viewport,
+.assertions-grid-container .ag-body-viewport {
+  min-width: 0 !important;
+  min-height: 0 !important;
+}
